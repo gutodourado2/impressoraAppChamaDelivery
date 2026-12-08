@@ -1,0 +1,8 @@
+# Keep ONLY compiled installers in the public Git repository
+# All source code, credentials, and build artifacts stay local-only
+*
+!.gitignore
+!instaladores/
+!instaladores/**
+instaladores/.DS_Store
+**/.DS_Store
